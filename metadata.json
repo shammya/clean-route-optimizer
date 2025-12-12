@@ -1,0 +1,8 @@
+{
+  "name": "CleanRoute Optimizer",
+  "description": "Optimizes carpool routes for cleaning crews using Gemini Thinking Mode and Live API.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
